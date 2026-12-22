@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Python build output
+build/
+dist/
+wheels/
+*.egg-info
+
+# IDE
+.vscode/
+.idea/
+
+# Generated vector database
+chroma_store/
+
+# DeepEval generated files
+.deepeval/
+
+# Course transcripts and potentially copyrighted content
+data/
+*.vtt
+goldens/*
+!goldens/goldens_generator.py
+# Transcript chunks written by export_chroma_chunks.py
+chunks_dump.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
